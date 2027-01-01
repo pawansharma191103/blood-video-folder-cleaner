@@ -1,0 +1,10 @@
+Package {
+    name: "blood_video_folder_cleaner"
+    version: "0.1.0"
+    entry: "blood_video_folder_cleaner.main"
+}
+
+
+
+
+
